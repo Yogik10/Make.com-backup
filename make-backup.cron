@@ -1,0 +1,2 @@
+# Ежедневно в 03:00, лог в файл. .env читает сам скрипт.
+0 3 * * * /usr/bin/python3 /opt/make-backup/make_backup.py >> /var/log/make-backup.log 2>&1
